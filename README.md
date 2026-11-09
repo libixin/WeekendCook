@@ -40,3 +40,8 @@
 <img width="2170" height="1024" alt="3c8723d294c3c222490a9e9ae1f32fda" src="https://github.com/user-attachments/assets/f38eed99-c125-4633-b11f-e8bd51db4c52" />
 ## 2026.11.1
 青椒牛肉、酸汤饭
+## 2026.11.7
+凉拌贡菜、蛋炒饭
+## 2026.11.8
+腊肉折耳根、土豆片汤
+
